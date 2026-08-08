@@ -208,7 +208,7 @@
 
     function share(btn) {
         var c = mix();
-        var text = "내가 배합한 초록색: " + hex(c) + " (초록 점수 " + score(c) + "점) — Let's Green 🌿";
+        var text = "내가 배합한 초록색: " + hex(c) + " (초록 점수 " + score(c) + "점) — 초록색을 만들자! 🌿 https://eeanzn.github.io/letsgreen/";
         var label = btn.textContent;
         if (navigator.clipboard) {
             navigator.clipboard.writeText(text).then(function () {
